@@ -15,17 +15,21 @@ My focus is on practical digital solutions that help businesses improve producti
 
 I am open to specialist, assistant and operational positions where I can demonstrate my practical skills and contribute to long-term business growth.
 
+
 ## Technical Toolkit
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Python](https://img.shields.io/badge/Python_Basic-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+| Category | Tools & Technologies |
+|---|---|
+| Generative AI | ChatGPT, Claude AI, Google Gemini |
+| Data Analytics | Microsoft Excel, Power BI |
+| Business Intelligence | Data Analysis, Dashboards, Reporting |
+| Automation | n8n, OpenAI API, Gemini API |
+| Programming | Python (Basic) |
+| Web Technologies | HTML, CSS, JavaScript (AI-assisted) |
+| Digital Platforms | WordPress, Canva |
+| Digital Marketing | Google Analytics, Google Ads, Meta Ads |
+| AI Applications | Prompt Engineering, Document Processing |
+
 
 ## Business Solutions
 
