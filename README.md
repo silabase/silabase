@@ -80,7 +80,7 @@ These projects are demonstration prototypes developed with AI assistance. They a
 
 ## Education
 
-- Postdoctoral Training — Artificial Intelligence in Modern Medicine
+- Postdoctoral — Artificial Intelligence in Modern Medicine
 - PhD — Information Technology, Business Intelligence
 - MSc — Information Technology Management
 - BSc — Computer Engineering, Software
