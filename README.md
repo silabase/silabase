@@ -24,7 +24,7 @@ I am open to specialist, assistant and operational positions where I can demonst
 | Data Analytics | Microsoft Excel, Power BI |
 | Business Intelligence | Data Analysis, Dashboards, Reporting |
 | Automation | n8n, OpenAI API, Gemini API |
-| Programming | Python (Basic) |
+| Programming | Python |
 | Web Technologies | HTML, CSS, JavaScript (AI-assisted) |
 | Digital Platforms | WordPress, Canva |
 | Digital Marketing | Google Analytics, Google Ads, Meta Ads |
