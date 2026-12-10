@@ -1,6 +1,27 @@
 # Hi, I'm Shahram Ajorlou
 
 ### AI & Digital Operations Specialist
+
+## n8n Projects — Direct Links
+
+- [AI Agent Course Assistant](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/01-ai-agent-course-assistant-telegram/README.md)
+- [Telegram Reservation Assistant](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/02-telegram-reservation-assistant/README.md)
+- [Divar Listing Monitor](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/03-divar-listing-monitor/README.md)
+- [Telegram Voice AI Assistant](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/04-telegram-voice-assistant/README.md)
+- [WordPress AI Article Publisher](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/05-wordpress-ai-article-publisher/README.md)
+- [Telegram Virtual Try-On](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/06-telegram-virtual-try-on/README.md)
+- [Telegram Broadcast Automation](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/07-telegram-broadcast/README.md)
+- [SMS & Voice Consultation Follow-Up](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/08-sms-consultation-follow-up/README.md)
+- [WooCommerce Product Queue](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/09-woocommerce-product-queue/README.md)
+- [Telegram ElevenLabs Voice Generator](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/10-telegram-elevenlabs-voice-generator/README.md)
+- [WordPress Social Publisher](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/11-wordpress-social-publisher/README.md)
+- [Instagram Content Publisher](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/12-instagram-content-publisher/README.md)
+- [Website AI FAQ Chatbot](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/13-website-ai-chatbot/README.md)
+- [Instagram DM Keyword Assistant](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/14-instagram-dm-keyword-assistant/README.md)
+- [YouTube Summarizer for Telegram](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/15-youtube-summarizer-telegram/README.md)
+
+[Open all workflows and JSON files](https://github.com/silabase/ai-business-portfolio/tree/main/n8n-workflows)
+
 Applied AI | Data Analytics | Business Intelligence | Automation
 
 **Open to full-time, on-site opportunities in Antalya, Türkiye.**
