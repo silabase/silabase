@@ -44,7 +44,7 @@ I am open to specialist, assistant and operational positions where I can demonst
 | Generative AI | ChatGPT, Claude AI, Google Gemini |
 | Data Analytics | Microsoft Excel, Power BI |
 | Business Intelligence | Data Analysis, Dashboards, Reporting |
-| Automation | n8n, OpenAI API, Gemini API |
+| Automation | N8N, OpenAI API, Gemini API, Claude API |
 | Programming | Python |
 | Web Technologies | HTML, CSS, JavaScript (AI-assisted) |
 | Digital Platforms | WordPress, Canva |
