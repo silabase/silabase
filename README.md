@@ -2,7 +2,7 @@
 
 ### AI & Digital Operations Specialist
 
-## n8n Projects — Direct Links
+## N8N Projects — Direct Links
 
 - [AI Agent Course Assistant](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/01-ai-agent-course-assistant-telegram/README.md)
 - [Telegram Reservation Assistant](https://github.com/silabase/ai-business-portfolio/blob/main/n8n-workflows/02-telegram-reservation-assistant/README.md)
